@@ -1,7 +1,8 @@
 ### Hi there 👋
-- 💻 I'm a Front-End developer based in Spain.
-- 🌱 Doing stuff with web technologies such as TypeScript, React.js, Next.js & Supabase.
+
+- 💻 I'm a Software Engineer based in Spain.
+- 🚀 Founder of [Alferez Studio](https://alferez.studio), building websites, apps and platforms for entrepreneurs.
 - 👯 Open Source collaborator.
-- 👪 Previously [GDG](https://developers.google.com/community/gdg) organizer.
+- 👪 Previously lead organizer of [GDG Jaén](https://www.meetup.com/es-ES/GDG-Jaen/), a community of +1,200 members.
 - 💬 Ask me about running, chess and hiking.
-- 📫 How to reach me: [Telegram](https://t.me/manuelalferez).
+- 📫 How to reach me: [Blog](https://manuelalferez.com/contact)
